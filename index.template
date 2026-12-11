@@ -59,19 +59,13 @@
   <body>
     <h1>Open223</h1>
     <p>
-        <u>Open223</u> is a collection of permissively-licensed open-source tools to facilitate exploration and usage of the emerging ASHRAE 223P standard. These tools are neither developed nor endorsed by ASHRAE -- instead, they are maintained by a small community of enthusiasts and developers who believe in making RDF data easier to use.
+        <u>Open223</u> is a collection of permissively-licensed open-source tools to facilitate exploration and usage of the emerging <a href="https://data.ashrae.org/standard223/">ASHRAE 223 standard</a>. These tools are neither developed nor endorsed by ASHRAE -- instead, they are maintained by a small community of enthusiasts and developers who believe in making RDF data easier to use.
     </p>
     <p>
         The following services are available through the Open223 effort. All code for these can be found on <a href="https://github.com/open223">GitHub</a>.
         <i>Please note that these services are updated semi-periodically and may not reflect the latest version of the (proposed) standard.</i>
     </p>
 
-    <h3>Advisory Public Reviews</h3>
-
-    <ul>
-        <li><b>PPR 1:</b> A copy of the 223P ontology for the first <a href="https://osr.ashrae.org/Online-Comment-Database/ShowDoc2/Table/DocumentAttachments/FileName/4301-223P_APRDraft.pdf/download/false">advisory public review</a> can be found at <a href="https://data.ashrae.org/BACnet/223p/223p.ttl">https://data.ashrae.org/BACnet/223p/223p.ttl</a>.</li>
-        <li><b>PPR 2:</b> A copy of the 223P ontology for the second advisory public review can be found <a href="/223p-1.0.0-ppr2.1.ttl">here</a>.
-    </ul>
     <p>
         This and other open223 pages were last updated on <u>LASTUPDATED</u>
     </p>
